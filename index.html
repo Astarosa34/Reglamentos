@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reglamentos Escolares</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            /* Paleta aplicada de tu imagen */
+            --dark-bg: #2c333a;       /* Gris Oxford */
+            --card-bg: #adc1cc;       /* Azul claro (ahora fondo de headers) */
+            --text-accent: #6d96a7;   /* Azul medio (acentos) */
+            --text-grey: #777d85;     /* Gris medio (texto secundario) */
+            --white-text: #f8f9fa;
+        }
+
+        body { 
+            background-color: var(--dark-bg); 
+            color: var(--white-text); 
+            font-family: 'Segoe UI', sans-serif; 
+        }
+
+        .reglamento-header { 
+            background-color: var(--card-bg); 
+            color: var(--dark-bg); 
+            padding: 12px; 
+            font-weight: 800; 
+            text-align: center; 
+            border-radius: 5px; 
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .card { 
+            background-color: #ffffff; 
+            border: none; 
+            padding: 20px;
+            border-radius: 8px;
+            color: #333;
+            transition: 0.3s; 
+        }
+
+        .card:hover { transform: scale(1.01); box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+
+        .img-fluid { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; }
+        
+        h5 { color: var(--text-accent); font-weight: bold; margin-top: 10px; }
+        
+        ul { padding-left: 20px; font-size: 0.95rem; color: #555; }
+        
+        p { color: #555; }
+    </style>
+</head>
+<body class="py-5">
+
+<div class="container">
+    <h1 class="text-center mb-5 text-uppercase" style="color: var(--card-bg);">Reglamentos</h1>
+    
+    <div class="reglamento-header">Reglamento del Laboratorio de Química</div>
+    <div class="row mb-5">
+        <div class="col-md-6 mb-3"><img src="https://sumanlab.com/wp-content/uploads/2024/05/normas-seguridad-laboratorio.jpg" class="img-fluid" alt="Química"></div>
+        <div class="col-md-6 mb-3"><img src="https://tse3.mm.bing.net/th/id/OIP.gF5O0dduqB_gYBHzIZ4-AwHaHa?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Seguridad"></div>
+        <div class="card w-100 mx-2">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Uso seguro del laboratorio</h5>
+                    <ul>
+                        <li>Usar bata, guantes y lentes de seguridad.</li>
+                        <li>No comer ni beber dentro del laboratorio.</li>
+                        <li>No tocar sustancias químicas sin autorización.</li>
+                        <li>Reportar accidentes inmediatamente.</li>
+                        <li>Mantener limpia el área de trabajo.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Materiales y sustancias</h5>
+                    <p>Todo material debe usarse con cuidado y bajo supervisión del docente.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="reglamento-header">Reglamento del Laboratorio de Computación</div>
+    <div class="row mb-5">
+        <div class="col-md-6 mb-3"><img src="https://thf.bing.com/th/id/R.40851b38863aabf09d78aef8b84997fa?rik=BkeaE1S2qFi9Sg&pid=ImgRaw&r=0" class="img-fluid" alt="Computo"></div>
+        <div class="col-md-6 mb-3"><img src="https://tse3.mm.bing.net/th/id/OIP.7WtTAD7o40ifNC1-ittbtgHaEK?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Digital"></div>
+        <div class="card w-100 mx-2">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Uso del equipo</h5>
+                    <ul>
+                        <li>No instalar programas sin permiso.</li>
+                        <li>No consumir alimentos ni bebidas.</li>
+                        <li>Cuidar teclado, mouse y monitor.</li>
+                        <li>No cambiar configuraciones del sistema.</li>
+                        <li>Apagar correctamente el equipo.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Responsabilidad digital</h5>
+                    <p>El internet debe usarse solo para actividades académicas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="reglamento-header">Reglamento del Salón de Clases</div>
+    <div class="row mb-5">
+        <div class="col-md-6 mb-3"><img src="https://tse1.mm.bing.net/th/id/OIP.S6NMt2butiiBJPaFEBH0YAHaFv?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Salon"></div>
+        <div class="col-md-6 mb-3"><img src="https://static.vecteezy.com/system/resources/previews/000/520/882/large_2x/classroom-vector.jpg" class="img-fluid" alt="Clase"></div>
+        <div class="card w-100 mx-2">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Convivencia en clase</h5>
+                    <ul>
+                        <li>Respetar al profesor y compañeros.</li>
+                        <li>Llegar puntual a clases.</li>
+                        <li>No usar celular sin autorización.</li>
+                        <li>Mantener limpio el salón.</li>
+                        <li>Participar con orden.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Ambiente de aprendizaje</h5>
+                    <p>El salón debe ser un espacio de respeto, atención y responsabilidad.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="reglamento-header">Reglamento del Estacionamiento</div>
+    <div class="row mb-5">
+        <div class="col-md-6 mb-3"><img src="https://thf.bing.com/th/id/R.23df61141add595e5866a159d4f7a69c?rik=3eOCM96avYzgzg&pid=ImgRaw&r=0" class="img-fluid" alt="Parking"></div>
+        <div class="col-md-6 mb-3"><img src="https://static.vecteezy.com/system/resources/previews/025/515/340/original/parking-top-view-garage-floor-with-cars-from-above-city-parking-lot-with-free-space-cartoon-street-carpark-with-various-vehicles-illustration-vector.jpg" class="img-fluid" alt="Vehiculos"></div>
+        <div class="card w-100 mx-2">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Normas de seguridad</h5>
+                    <ul>
+                        <li>Respetar los espacios asignados.</li>
+                        <li>No exceder la velocidad permitida.</li>
+                        <li>No bloquear entradas ni salidas.</li>
+                        <li>Usar correctamente los señalamientos.</li>
+                        <li>Cuidar vehículos y peatones.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Orden vehicular</h5>
+                    <p>El estacionamiento debe mantenerse organizado para evitar accidentes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="reglamento-header">Reglamento de la Cancha de Fútbol</div>
+    <div class="row mb-5">
+        <div class="col-md-6 mb-3"><img src="https://elpopular.cronosmedia.glr.pe/original/2024/03/05/65e7077c5b976640cd68aa3d.jpg" class="img-fluid" alt="Cancha"></div>
+        <div class="col-md-6 mb-3"><img src="https://elpopular.cronosmedia.glr.pe/original/2024/03/10/65edaa48b3e24c46c93a9d08.jpg" class="img-fluid" alt="Juego"></div>
+        <div class="card w-100 mx-2">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Uso de la cancha</h5>
+                    <ul>
+                        <li>Usar calzado deportivo adecuado.</li>
+                        <li>No ingresar con comida o bebidas.</li>
+                        <li>Respetar turnos y horarios.</li>
+                        <li>No dañar porterías ni malla.</li>
+                        <li>Jugar con respeto y deportividad.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Juego limpio</h5>
+                    <p>La cancha debe utilizarse de forma responsable y segura.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> 
